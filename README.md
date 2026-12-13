@@ -96,7 +96,15 @@ Projeto acadêmico sobre redes neurais convolucionais e aprendizado por transfer
 - Utilização de modelos pré-treinados.
 - Experimentos com arquiteturas ResNet.
 
+<div align="center">
+
+[![Repositório](https://img.shields.io/badge/VER_REPOSITÓRIO-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deboragoncalves35/CNN-Transfer-Learning)
+
+</div>
+
 </td>
+<td width="50%" valign="top">
+
 </tr>
 
 <tr>
