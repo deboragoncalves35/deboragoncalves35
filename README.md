@@ -8,7 +8,6 @@
 
 📍 Brasília, Brasil
 
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deboragoncalves35)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debora-goncalves-costa/)
 
 </div>
@@ -56,7 +55,7 @@ Aqui compartilho alguns dos meus projetos acadêmicos e pessoais, envolvendo des
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <div align="center">
 
@@ -80,7 +79,7 @@ Programa desenvolvido em C para contar a frequência de palavras em arquivos de 
 </div>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <div align="center">
 
@@ -103,12 +102,9 @@ Projeto acadêmico sobre redes neurais convolucionais e aprendizado por transfer
 </div>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-</tr>
-
-<tr>
-
+<div align="center">
 
 ### 🔎 Busca Vetorial Moderna
 
@@ -122,22 +118,11 @@ Projeto em equipe voltado à busca vetorial e recuperação de documentos por si
 - Busca por similaridade vetorial.
 - Recuperação de documentos relevantes.
 
-</td>
-<td width="50%" valign="top">
-
 <div align="center">
 
-### 🤖 Autoencoder para Comunicações RF
-
-`Python` `TensorFlow` `Keras`
+[![Repositório](https://img.shields.io/badge/VER_REPOSITÓRIO-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deboragoncalves35/Busca_Vetorial_Moderna)
 
 </div>
-
-Projeto acadêmico de implementação de uma arquitetura autoencoder aplicada a comunicações por radiofrequência.
-
-- Desenvolvimento de encoder e decoder.
-- Treinamento da rede neural.
-- Avaliação da reconstrução dos dados.
 
 </td>
 </tr>
@@ -145,8 +130,7 @@ Projeto acadêmico de implementação de uma arquitetura autoencoder aplicada a 
 
 <div align="center">
 
-### 📂 Veja outros projetos
-
-[![GitHub](https://img.shields.io/badge/ACESSAR_TODOS_OS_REPOSITÓRIOS-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deboragoncalves35?tab=repositories)
+[![GitHub](https://img.shields.io/badge/VER_TODOS_OS_REPOSITÓRIOS-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deboragoncalves35?tab=repositories)
 
 </div>
+
