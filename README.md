@@ -108,9 +108,7 @@ Projeto acadêmico sobre redes neurais convolucionais e aprendizado por transfer
 </tr>
 
 <tr>
-<td width="50%" valign="top">
 
-<div align="center">
 
 ### 🔎 Busca Vetorial Moderna
 
